@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "classportal-d0607",
+          "appId": "1:975776653590:android:680969042a43d038ca3037",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "classportal-d0607",
+          "configurations": {
+            "android": "1:975776653590:android:680969042a43d038ca3037",
+            "ios": "1:975776653590:ios:4200a297e931a71cca3037",
+            "macos": "1:975776653590:ios:4200a297e931a71cca3037",
+            "web": "1:975776653590:web:37a5be287346a61dca3037",
+            "windows": "1:975776653590:web:25c6e0b0946219bcca3037"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

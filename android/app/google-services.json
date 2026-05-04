@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "975776653590",
+    "project_id": "classportal-d0607",
+    "storage_bucket": "classportal-d0607.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975776653590:android:680969042a43d038ca3037",
+        "android_client_info": {
+          "package_name": "com.antigravity.class_portal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqU9IhscSyNcPNxmgycgP6dVO6S-mpNvQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
